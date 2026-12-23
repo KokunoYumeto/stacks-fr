@@ -47,8 +47,8 @@ Pour compiler : [COMPILATION.md](editions/2026-12-23-c304430/COMPILATION.md). Po
 ## Lire en ligne
 
 Le [lecteur en cinq langues](https://kokunoyumeto.github.io/stacks-reader/) présente le Stacks Project en anglais, français,
-chinois, japonais et coréen, avec les étiquettes de l'original. Il montre encore l'état du 28 juillet 2026 ; sa mise à jour
-est en préparation.
+chinois, japonais et coréen, avec les étiquettes de l'original. Depuis le 23 décembre 2026 il
+montre le texte de cette édition (révision `c304430680` du 17 décembre 2026).
 
 ## Éditions précédentes
 
