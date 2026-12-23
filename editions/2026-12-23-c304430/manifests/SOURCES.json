@@ -1,0 +1,935 @@
+{
+ "edition": "fr-2026.12.23-c304430-r1",
+ "upstream": "https://github.com/stacks/stacks-project",
+ "revision": "c304430680067bbf297f5de395d173e0d2e42e3a",
+ "chapters": [
+  {
+   "chapter": 1,
+   "stem": "introduction",
+   "file": "001_introduction.fr.tex",
+   "sha256": "9C3B345E243B54059C2C348322AF63B8EFF0EC56CB39957FB8D1C1A04AE316C4",
+   "bytes": 7654,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 2,
+   "stem": "conventions",
+   "file": "002_conventions.fr.tex",
+   "sha256": "865305C5416E04640E49CE795CEBDB3B52080D81610C4039D70264D78C2ED5C4",
+   "bytes": 2025,
+   "changed_since_20260930": false
+  },
+  {
+   "chapter": 3,
+   "stem": "sets",
+   "file": "003_sets.fr.tex",
+   "sha256": "506B292D543CFDBB946E3CB993B7B5DA334FFE35F318A070C4E3D1D8F3096249",
+   "bytes": 51331,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 4,
+   "stem": "categories",
+   "file": "004_categories.fr.tex",
+   "sha256": "E1AB60E1C32CA9618599988D48BD3E6D0C9F24A341745D9DA8F02B05FCC71FD8",
+   "bytes": 380579,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 5,
+   "stem": "topology",
+   "file": "005_topology.fr.tex",
+   "sha256": "CA4E9D69FCA2ABC332306290D608AC501FF3D019C7631219BCDEE3CF8DBE3DD9",
+   "bytes": 258906,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 6,
+   "stem": "sheaves",
+   "file": "006_sheaves.fr.tex",
+   "sha256": "D337D45E0291D37994B763DDD17D668E6126C0DFCEA19488C157B7347E17CD3E",
+   "bytes": 202292,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 7,
+   "stem": "sites",
+   "file": "007_sites.fr.tex",
+   "sha256": "B004016860DB30EED5BA0682282ABCFBA5C1B4B3123173FE92CD78970CC03B50",
+   "bytes": 459787,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 8,
+   "stem": "stacks",
+   "file": "008_stacks.fr.tex",
+   "sha256": "3B224B0C6D0BE2EABCFEB04ACF0C864E056AC0AA77670D062FDDE970B018F664",
+   "bytes": 147695,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 9,
+   "stem": "fields",
+   "file": "009_fields.fr.tex",
+   "sha256": "FAB38ED7EE0D2FAAB02EF595BE46592A5316A086B751ABFC7FCB806577DC7AD8",
+   "bytes": 157792,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 10,
+   "stem": "algebra",
+   "file": "010_algebra.fr.tex",
+   "sha256": "A4770701BF5CB97D91D9992EFA3B7C8FE8D49B07DC0B0E4CE37B6FF8BC6B0952",
+   "bytes": 1938039,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 11,
+   "stem": "brauer",
+   "file": "011_brauer.fr.tex",
+   "sha256": "71C5E6301376E1C7C03F387A39E72F3025165EFB896D8A8CC680B513362A20EB",
+   "bytes": 31383,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 12,
+   "stem": "homology",
+   "file": "012_homology.fr.tex",
+   "sha256": "82DB7884C843560520207137A1131A53585C6AF33650D49FE50EE2423B8A84C2",
+   "bytes": 284145,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 13,
+   "stem": "derived",
+   "file": "013_derived.fr.tex",
+   "sha256": "39969C9CA00CE02D41DCAA85715BBCEF6D1710A62A096CCE54CD92E40DEEC656",
+   "bytes": 478719,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 14,
+   "stem": "simplicial",
+   "file": "014_simplicial.fr.tex",
+   "sha256": "F3A738AF95ABAEB2902B0EE86CE1051BD8A53193920B593634BA4FAB23B529B6",
+   "bytes": 248329,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 15,
+   "stem": "more-algebra",
+   "file": "015_more-algebra.fr.tex",
+   "sha256": "ED3310C0ECA235A7F65F0ADA7800402513431162C99D1EB402F2740029680452",
+   "bytes": 1627896,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 16,
+   "stem": "smoothing",
+   "file": "016_smoothing.fr.tex",
+   "sha256": "6081634592E8F503BC735E35601E8F90E42F5DEC7BB8C46DA90C92B8ABEEB4D0",
+   "bytes": 152294,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 17,
+   "stem": "modules",
+   "file": "017_modules.fr.tex",
+   "sha256": "62135E6086B97A08313669C7C56384A12C31BFD4BC3847BE0063A8E3DB13CAD9",
+   "bytes": 218489,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 18,
+   "stem": "sites-modules",
+   "file": "018_sites-modules.fr.tex",
+   "sha256": "CE8DCE57C5C660E0C8DAD0D96598A8CBEEF34991826A5E73219AF5EBC57E5AA3",
+   "bytes": 331399,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 19,
+   "stem": "injectives",
+   "file": "019_injectives.fr.tex",
+   "sha256": "A0DE1BFBE8E2D6A77CEEC1A0344BA356881454BB5DFF5FD7AD52C70BD9C99F01",
+   "bytes": 113159,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 20,
+   "stem": "cohomology",
+   "file": "020_cohomology.fr.tex",
+   "sha256": "50A7EE09955E5B25E6CC7175F748898C23455656AA79C319C35E5F8C94BB0412",
+   "bytes": 551443,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 21,
+   "stem": "sites-cohomology",
+   "file": "021_sites-cohomology.fr.tex",
+   "sha256": "6E135A1211328ADB03C2CF5E1CAB8FC096031E25B4AA104D1B2D506BFBD2AC55",
+   "bytes": 578081,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 22,
+   "stem": "dga",
+   "file": "022_dga.fr.tex",
+   "sha256": "7315E05BCF3F647121CFD7AD2C11C148D2ED067F6CC14D93212F587C2E845378",
+   "bytes": 279393,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 23,
+   "stem": "dpa",
+   "file": "023_dpa.fr.tex",
+   "sha256": "4E2D82630FB10452AE049B687E5EA0FF8C54D5C2C81C7BCD319BBC0F806658DC",
+   "bytes": 125035,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 24,
+   "stem": "sdga",
+   "file": "024_sdga.fr.tex",
+   "sha256": "C8262A077FB156D2C91878F046E2D9659060B362CA3BDDC257F1C247EC87EB5F",
+   "bytes": 251835,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 25,
+   "stem": "hypercovering",
+   "file": "025_hypercovering.fr.tex",
+   "sha256": "A19948B77D3E347FDE828CC10A6C85F20598C5832A6450A05463518339D5275B",
+   "bytes": 121616,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 26,
+   "stem": "schemes",
+   "file": "026_schemes.fr.tex",
+   "sha256": "CB2D0EE19EF52D7CAB0C5B2B40AB0DF8684C553C06E7EA98164369ED389BEAE1",
+   "bytes": 190590,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 27,
+   "stem": "constructions",
+   "file": "027_constructions.fr.tex",
+   "sha256": "FB4FD7354424EEAB12BEFAE8267DD6A33995168428205321FCAA12EC01064EB1",
+   "bytes": 195846,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 28,
+   "stem": "properties",
+   "file": "028_properties.fr.tex",
+   "sha256": "8E00B6527C516B01EB2400597E2E324C72A55D6BF116C723A9D091A84E6AFFB6",
+   "bytes": 219678,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 29,
+   "stem": "morphisms",
+   "file": "029_morphisms.fr.tex",
+   "sha256": "4370714EFCFAEC7688EDDA41FE36838B9734D365AAC15EA8A2291F0CE3C294F8",
+   "bytes": 637609,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 30,
+   "stem": "coherent",
+   "file": "030_coherent.fr.tex",
+   "sha256": "635119553FC94FDABCD5041F43673496F3E889B74DE0B8136EAFB4B0CA28F3EA",
+   "bytes": 332402,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 31,
+   "stem": "divisors",
+   "file": "031_divisors.fr.tex",
+   "sha256": "6578D1463592AC9F01C550481CAEA7252F9E3DFB7CD159070F824B0E5B0CD5C2",
+   "bytes": 422313,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 32,
+   "stem": "limits",
+   "file": "032_limits.fr.tex",
+   "sha256": "7C4442129856AABA745A3B22C442629C2B5C1F68BED3AA1C3098A772CAEE7B38",
+   "bytes": 238402,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 33,
+   "stem": "varieties",
+   "file": "033_varieties.fr.tex",
+   "sha256": "4484076D605BD1700FB01E04E9ED80F68779C0B2C1FB3908A0508846506F1F69",
+   "bytes": 486024,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 34,
+   "stem": "topologies",
+   "file": "034_topologies.fr.tex",
+   "sha256": "B0F1AD45F99FBA04BB4EC7FBF9874854682B0BB559ED77B5149FAEFE8E517FC8",
+   "bytes": 179983,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 35,
+   "stem": "descent",
+   "file": "035_descent.fr.tex",
+   "sha256": "60A8974F47C3AF43C4A95D13B5E6817690DD0CF1755747C723ACCA0229458C88",
+   "bytes": 387389,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 36,
+   "stem": "perfect",
+   "file": "036_perfect.fr.tex",
+   "sha256": "1726D5EE022FF29234704E36D035B9563EB9C2586A92581231FA36525EA82F89",
+   "bytes": 451334,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 37,
+   "stem": "more-morphisms",
+   "file": "037_more-morphisms.fr.tex",
+   "sha256": "CA43E3E930B66D10E467AFA248F95857385803FE51ABF889445FE6FD1F8A7690",
+   "bytes": 1005253,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 38,
+   "stem": "flat",
+   "file": "038_flat.fr.tex",
+   "sha256": "EF232AE801DA3C5A1F781E74C4831EF04DA5DE2B8ECB0BDB501A5A0A791988B0",
+   "bytes": 610333,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 39,
+   "stem": "groupoids",
+   "file": "039_groupoids.fr.tex",
+   "sha256": "E01303D97A0345FF6042CA4CA3FBDB52B083E79F9637ED03BEEF9D3C55B51C2F",
+   "bytes": 207792,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 40,
+   "stem": "more-groupoids",
+   "file": "040_more-groupoids.fr.tex",
+   "sha256": "DB6E5F86B6BB85D33F0684090B436434EA9AC705A69EB724252B20897EAB8275",
+   "bytes": 131564,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 41,
+   "stem": "etale",
+   "file": "041_etale.fr.tex",
+   "sha256": "A9DA3914D4879A1D1D4C1C7169A5B1C5DF0755AAFD07B0C65FF793D5886CDB49",
+   "bytes": 118179,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 42,
+   "stem": "chow",
+   "file": "042_chow.fr.tex",
+   "sha256": "13118BA5FCFEF82448F6E55B20FD6BDD15071A12A05A5077FBD84151C45727F3",
+   "bytes": 753634,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 43,
+   "stem": "intersection",
+   "file": "043_intersection.fr.tex",
+   "sha256": "31953D28C821CE0B53C25A127A2315618600EAF178F797E3B4DA5AF0AE1D2596",
+   "bytes": 134419,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 44,
+   "stem": "pic",
+   "file": "044_pic.fr.tex",
+   "sha256": "5F68BB3D9A4C898EB269F752907A131FA645694D8F5BC97777A7534155AE891A",
+   "bytes": 66410,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 45,
+   "stem": "weil",
+   "file": "045_weil.fr.tex",
+   "sha256": "A90191E9DC244131BFB5FE152281D31D69FCEA1CFC80EBF881D3882FC936493E",
+   "bytes": 222128,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 46,
+   "stem": "adequate",
+   "file": "046_adequate.fr.tex",
+   "sha256": "5BB5CEC1B6C39FBBF64E3CBE14D7FFBB71E8A58AA9452323E8727B659CE1C439",
+   "bytes": 118772,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 47,
+   "stem": "dualizing",
+   "file": "047_dualizing.fr.tex",
+   "sha256": "BD05A8923D21FF8EAB3F8A3AD1C9F243481D473488ED183990F7C34DAEEF8D90",
+   "bytes": 231106,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 48,
+   "stem": "duality",
+   "file": "048_duality.fr.tex",
+   "sha256": "28D2582BAA05ACC77864948B325875EDDBB6B507A94F24D6F2E8395A157B6173",
+   "bytes": 375240,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 49,
+   "stem": "discriminant",
+   "file": "049_discriminant.fr.tex",
+   "sha256": "350314760032F967E727C7DF8E83D7CE5571B741CA0D12E47110D5FC3A643BF2",
+   "bytes": 140859,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 50,
+   "stem": "derham",
+   "file": "050_derham.fr.tex",
+   "sha256": "51EA71F345516EC1B9F10EDFE888C56B0C2D9593AB343A56269DD6C722DFEC36",
+   "bytes": 247930,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 51,
+   "stem": "local-cohomology",
+   "file": "051_local-cohomology.fr.tex",
+   "sha256": "5AA8B418C63ECB8DB3A08997989E551DBBCD861D24A0F13B8075C6A57D26F0EA",
+   "bytes": 214588,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 52,
+   "stem": "algebraization",
+   "file": "052_algebraization.fr.tex",
+   "sha256": "957B145C04D204865E2C43DBD15E028540A3BD8F976D105A83E3F948A127BD33",
+   "bytes": 402244,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 53,
+   "stem": "curves",
+   "file": "053_curves.fr.tex",
+   "sha256": "8C8C21C54DE15F18ECFC8B9D130D748A19EFF95A25D24A92607AA117BC596C4F",
+   "bytes": 296678,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 54,
+   "stem": "resolve",
+   "file": "054_resolve.fr.tex",
+   "sha256": "426D130963764D6C72D3937C82B8401B38A3FF3834590C86B4576F6D89EB875D",
+   "bytes": 224031,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 55,
+   "stem": "models",
+   "file": "055_models.fr.tex",
+   "sha256": "6AACBD27C6713391D071DAA0879EDC6C68BD3F6941C0D14D99FE993075968372",
+   "bytes": 217436,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 56,
+   "stem": "functors",
+   "file": "056_functors.fr.tex",
+   "sha256": "C4607489758CAFCB35131089645F1E007D615C1D1D6FF126EA6870B60A0144B9",
+   "bytes": 90719,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 57,
+   "stem": "equiv",
+   "file": "057_equiv.fr.tex",
+   "sha256": "5053D0D6997DA95B668733FF4D57CAE530E52224A7EF914570953C69086D8B7D",
+   "bytes": 179948,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 58,
+   "stem": "pione",
+   "file": "058_pione.fr.tex",
+   "sha256": "54E6525F64A59B6C30B55CA488A8340A74E8655EA76E9AE241907912230873F9",
+   "bytes": 334162,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 59,
+   "stem": "etale-cohomology",
+   "file": "059_etale-cohomology.fr.tex",
+   "sha256": "489B57CC31211ECD90AF447622557B6696756E876D99EE1A727ED93CD8E1E168",
+   "bytes": 965438,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 60,
+   "stem": "crystalline",
+   "file": "060_crystalline.fr.tex",
+   "sha256": "E840BC9EAF616601791278498AF499BC0F258B23BF2BDD73D3F6CE7D2D4CD1D5",
+   "bytes": 228838,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 61,
+   "stem": "proetale",
+   "file": "061_proetale.fr.tex",
+   "sha256": "768674C143FB1925EF7311DC342F8611E4C550F6C59C5C2A9A3C2D99022EEECA",
+   "bytes": 275636,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 62,
+   "stem": "relative-cycles",
+   "file": "062_relative-cycles.fr.tex",
+   "sha256": "08F9DFE949C494F5C3083899B58090BF53A1AEA3719E9586AEB633E17E862403",
+   "bytes": 139903,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 63,
+   "stem": "more-etale",
+   "file": "063_more-etale.fr.tex",
+   "sha256": "097E07F9C3B54ABF9A9568D78325976D1876154E5BFD8580586DC4C61369BF90",
+   "bytes": 208233,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 64,
+   "stem": "trace",
+   "file": "064_trace.fr.tex",
+   "sha256": "33E8FF2C28DC9913C8545D44E4B13FDBFF3CA3CDD70B5050A3DD8340AC35962F",
+   "bytes": 143271,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 65,
+   "stem": "spaces",
+   "file": "065_spaces.fr.tex",
+   "sha256": "1CD39511272781D4126AC012ECBC0C0BCACFC35798DF2ECB3E967A8F261E48C1",
+   "bytes": 121363,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 66,
+   "stem": "spaces-properties",
+   "file": "066_spaces-properties.fr.tex",
+   "sha256": "E48BFA7F5D85467F711635EADCF18BD1445EB815D5EC776E28BBD3703FC1BBFA",
+   "bytes": 238396,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 67,
+   "stem": "spaces-morphisms",
+   "file": "067_spaces-morphisms.fr.tex",
+   "sha256": "E3C9EB317E32DB83CA054C47BA3AC031CB1B74B0525DA7B058791AE58D66ACF1",
+   "bytes": 430534,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 68,
+   "stem": "decent-spaces",
+   "file": "068_decent-spaces.fr.tex",
+   "sha256": "BC10CCEF77ECCA37C4FD875FA18C0B3EF3B6437C15BDBE9CEDC4722208221448",
+   "bytes": 242925,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 69,
+   "stem": "spaces-cohomology",
+   "file": "069_spaces-cohomology.fr.tex",
+   "sha256": "C68B81F73D625CC2B27DE32430A526D2F85F26C7E30E8C528A5F030A9890077A",
+   "bytes": 186652,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 70,
+   "stem": "spaces-limits",
+   "file": "070_spaces-limits.fr.tex",
+   "sha256": "297E9E337106E0544DCC10EE560A17FBB22EEC44D142A57A705FE6A88D0E41FC",
+   "bytes": 247552,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 71,
+   "stem": "spaces-divisors",
+   "file": "071_spaces-divisors.fr.tex",
+   "sha256": "0C9ABB788E5EAF56919932B52F4502CAED16029884B31CBE02EDADE0DEB5F3DA",
+   "bytes": 177052,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 72,
+   "stem": "spaces-over-fields",
+   "file": "072_spaces-over-fields.fr.tex",
+   "sha256": "C301735400EAEA0B754FAFA0B089F973465792D7ED3075BFC7CD566DF827F6C8",
+   "bytes": 141500,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 73,
+   "stem": "spaces-topologies",
+   "file": "073_spaces-topologies.fr.tex",
+   "sha256": "BC59259750A2DA4C5DAD3B9526201A4147F610B32A20641B8F8BA523139BD039",
+   "bytes": 53555,
+   "changed_since_20260930": false
+  },
+  {
+   "chapter": 74,
+   "stem": "spaces-descent",
+   "file": "074_spaces-descent.fr.tex",
+   "sha256": "9AE401AB9B35C74F4B489E5C3B7B57BA333FC49E75A005AE972B68040B5F90D4",
+   "bytes": 149624,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 75,
+   "stem": "spaces-perfect",
+   "file": "075_spaces-perfect.fr.tex",
+   "sha256": "3139E855C45CD35D36008328175B2D7422FD817AF1F705ACBC87E5D98836D461",
+   "bytes": 303671,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 76,
+   "stem": "spaces-more-morphisms",
+   "file": "076_spaces-more-morphisms.fr.tex",
+   "sha256": "8C0C29EEF98BDF6584ACCB03200386B6759BCDE3F90AC5E40A6212724AEE98F5",
+   "bytes": 568271,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 77,
+   "stem": "spaces-flat",
+   "file": "077_spaces-flat.fr.tex",
+   "sha256": "97D1685FB1407A48AAC17FAD3E85E83001B450577547D9A2D3823DE7451A6526",
+   "bytes": 114274,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 78,
+   "stem": "spaces-groupoids",
+   "file": "078_spaces-groupoids.fr.tex",
+   "sha256": "FB11D7BF5FFAAED1DC1EFAD1A0803C6DAB5D5B475992E40266121C8482F5213C",
+   "bytes": 130659,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 79,
+   "stem": "spaces-more-groupoids",
+   "file": "079_spaces-more-groupoids.fr.tex",
+   "sha256": "407406901551CABCB7558E770631DD5A5F158E7CD979C611DB598DD64DD2FAF6",
+   "bytes": 103256,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 80,
+   "stem": "bootstrap",
+   "file": "080_bootstrap.fr.tex",
+   "sha256": "A333AFDC00A361CC2A7DE58E1F124507E7597B29EF04FB5CE4A57C41F1E80003",
+   "bytes": 99688,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 81,
+   "stem": "spaces-pushouts",
+   "file": "081_spaces-pushouts.fr.tex",
+   "sha256": "E472026F8C5CCB95AED68AE0FC2E7C285D1AEAF8C933F9E210ADD8CED7EC230C",
+   "bytes": 178039,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 82,
+   "stem": "spaces-chow",
+   "file": "082_spaces-chow.fr.tex",
+   "sha256": "3661E8276AEF5725C78054C059B553FECDC9F5297BE08C815FBCAF2635D93C89",
+   "bytes": 190387,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 83,
+   "stem": "groupoids-quotients",
+   "file": "083_groupoids-quotients.fr.tex",
+   "sha256": "F699F1AFD64D96073EAC8EE8D9F7BA428ECD7A2BE8687479178311D66060E621",
+   "bytes": 56786,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 84,
+   "stem": "spaces-more-cohomology",
+   "file": "084_spaces-more-cohomology.fr.tex",
+   "sha256": "B974DC8E5DFFFA54F9F1A52264354DCB416540A1FCAAEE4C31A832411E9C9944",
+   "bytes": 77135,
+   "changed_since_20260930": false
+  },
+  {
+   "chapter": 85,
+   "stem": "spaces-simplicial",
+   "file": "085_spaces-simplicial.fr.tex",
+   "sha256": "620FE90DA96488DDD4DDA879D045DBD074B92282518DF602792F8C4BDC85B5CE",
+   "bytes": 321335,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 86,
+   "stem": "spaces-duality",
+   "file": "086_spaces-duality.fr.tex",
+   "sha256": "5129C3567388929AB83F4BBB34EBED092AD4FFC4D896DD6BCC78520ED3C549F3",
+   "bytes": 86459,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 87,
+   "stem": "formal-spaces",
+   "file": "087_formal-spaces.fr.tex",
+   "sha256": "570367A63AC1BBCADEDEC29E8CF7B782DAECF20C982E709B1EA0A19553BE7C12",
+   "bytes": 355379,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 88,
+   "stem": "restricted",
+   "file": "088_restricted.fr.tex",
+   "sha256": "ADCB24147D255159CF9F51B7E874BC908655EA2CC86B449D5A0B3C17B1100804",
+   "bytes": 309367,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 89,
+   "stem": "spaces-resolve",
+   "file": "089_spaces-resolve.fr.tex",
+   "sha256": "E9F00CCDF6FF1EC4F1E405C9B37775A83167C6BDFB75320A54AE2F31209C348D",
+   "bytes": 47474,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 90,
+   "stem": "formal-defos",
+   "file": "090_formal-defos.fr.tex",
+   "sha256": "4FDD5F59D755310DD762D021231381C84544B5F29E95555DD2501D2510F6C131",
+   "bytes": 308216,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 91,
+   "stem": "defos",
+   "file": "091_defos.fr.tex",
+   "sha256": "8F6818FC3819507E2C72EEB80B1028AB1DAAA3C3A4E10673E3FAE430F0DB7A92",
+   "bytes": 227746,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 92,
+   "stem": "cotangent",
+   "file": "092_cotangent.fr.tex",
+   "sha256": "B00D05617E43AF33F441923A31B68221A682FDDCEF7AE4656934090F08E56A12",
+   "bytes": 188317,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 93,
+   "stem": "examples-defos",
+   "file": "093_examples-defos.fr.tex",
+   "sha256": "43AB0108903DE456933AA7248472CA562327CD0D6B844BD240A47D09E1B10371",
+   "bytes": 143366,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 94,
+   "stem": "algebraic",
+   "file": "094_algebraic.fr.tex",
+   "sha256": "4524FF71295D87551B6BF89B577F01DE34799E0B9072F12FF453CD5634F77235",
+   "bytes": 106249,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 95,
+   "stem": "examples-stacks",
+   "file": "095_examples-stacks.fr.tex",
+   "sha256": "B8EFBD94C0E12EB225A36396EFD17EF221D969CBEA30DEE0AC5B782E61AB5174",
+   "bytes": 70217,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 96,
+   "stem": "stacks-sheaves",
+   "file": "096_stacks-sheaves.fr.tex",
+   "sha256": "28235185AEAEE3917691811EA031EA41124F83CD631EF133C9E50FCC00248822",
+   "bytes": 205290,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 97,
+   "stem": "criteria",
+   "file": "097_criteria.fr.tex",
+   "sha256": "D6A008707EA160F061229A7A945330BA2A3304C81644DE97502D164E66E12B65",
+   "bytes": 139638,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 98,
+   "stem": "artin",
+   "file": "098_artin.fr.tex",
+   "sha256": "1591F42DEA97093BFBC892B75508727FB3B039331B86DB52A4F2A25BC1996DA1",
+   "bytes": 283231,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 99,
+   "stem": "quot",
+   "file": "099_quot.fr.tex",
+   "sha256": "75272D66C8163E648542B95518477E1043E7A8EA2290167F9592CBA1D26B21E1",
+   "bytes": 247669,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 100,
+   "stem": "stacks-properties",
+   "file": "100_stacks-properties.fr.tex",
+   "sha256": "C64FF6E971B7549C09DB994B996A43FAAF387BBB28DC88545917EBD182178FF5",
+   "bytes": 130107,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 101,
+   "stem": "stacks-morphisms",
+   "file": "101_stacks-morphisms.fr.tex",
+   "sha256": "E3F38F40AF2EB207BE6F34843F28D4741274C8BC8162587740E31C5901DCB783",
+   "bytes": 437109,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 102,
+   "stem": "stacks-limits",
+   "file": "102_stacks-limits.fr.tex",
+   "sha256": "19384BAB936C568878A5D0FE73A270EB70BC6ADD31B55DED96FB2B509DE6DD37",
+   "bytes": 44362,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 103,
+   "stem": "stacks-cohomology",
+   "file": "103_stacks-cohomology.fr.tex",
+   "sha256": "39568B0F901AEA65D453DA44CAADBED7F4C5D936A224B047393A9E7507550735",
+   "bytes": 172738,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 104,
+   "stem": "stacks-perfect",
+   "file": "104_stacks-perfect.fr.tex",
+   "sha256": "AE9128DC6360CBB1E46DFB39C6C0C834EF4CC2AAFE2A32AF0069DC69117DF809",
+   "bytes": 57337,
+   "changed_since_20260930": false
+  },
+  {
+   "chapter": 105,
+   "stem": "stacks-introduction",
+   "file": "105_stacks-introduction.fr.tex",
+   "sha256": "0245CCFD0B7EC672FFED91FA41F7A8DF96F192A369EB456035E6F453658607A9",
+   "bytes": 21063,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 106,
+   "stem": "stacks-more-morphisms",
+   "file": "106_stacks-more-morphisms.fr.tex",
+   "sha256": "5B9F708941295220484D9C2C0B542411457948C62651C4CABDAE44F8CFC2D5A0",
+   "bytes": 199985,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 107,
+   "stem": "stacks-geometry",
+   "file": "107_stacks-geometry.fr.tex",
+   "sha256": "BF1052B0B1CF1DBF31058BA1DA9A7B43307D0324F601DC4002FA7B0FDF49258B",
+   "bytes": 97662,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 108,
+   "stem": "moduli",
+   "file": "108_moduli.fr.tex",
+   "sha256": "B442B70FD9F0AE67A99FEEC2BBDBD315470314A6F3503BD83FA2A0F76C0365B5",
+   "bytes": 88091,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 109,
+   "stem": "moduli-curves",
+   "file": "109_moduli-curves.fr.tex",
+   "sha256": "CFA12A9A00ED20C04C1CBA3248D4DCA40EA4FA3B891E3DB6D64A5E4C01F96D78",
+   "bytes": 138872,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 110,
+   "stem": "examples",
+   "file": "110_examples.fr.tex",
+   "sha256": "931BCE1D16E4F3C7E475F23C5DA89482D945FCB02D83443F6AA23ECF81CA708E",
+   "bytes": 293625,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 111,
+   "stem": "exercises",
+   "file": "111_exercises.fr.tex",
+   "sha256": "160FF37715C795B7EDFCC25791AF572AFD813B817948BAB4836323FA9605C96D",
+   "bytes": 255813,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 112,
+   "stem": "guide",
+   "file": "112_guide.fr.tex",
+   "sha256": "F01719EF3CDFC7632BAF9C1011E5D208FCE12CF8BF56F4C3BC17D268575E8CE8",
+   "bytes": 53045,
+   "changed_since_20260930": false
+  },
+  {
+   "chapter": 113,
+   "stem": "desirables",
+   "file": "113_desirables.fr.tex",
+   "sha256": "B3D3EAFE5E561D84218681C1D128CCBB726BD466650D1EE37BA874402F072F0C",
+   "bytes": 12962,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 114,
+   "stem": "coding",
+   "file": "114_coding.fr.tex",
+   "sha256": "50763301125D290A5383470F25B67BFBFD02C68C37C4E25F381D0DCCB518AF84",
+   "bytes": 6899,
+   "changed_since_20260930": false
+  },
+  {
+   "chapter": 115,
+   "stem": "obsolete",
+   "file": "115_obsolete.fr.tex",
+   "sha256": "F288381ADDD0B6CC99AFF31A29442CC63E9F6F5C885EC426C199515EA0BE6209",
+   "bytes": 205696,
+   "changed_since_20260930": true
+  },
+  {
+   "chapter": 116,
+   "stem": "fdl",
+   "file": "116_fdl.fr.tex",
+   "sha256": "41F30F5C60D0D61012E3BA7D80AD27BE062B7132D84ADE3102E460E619E9A9F6",
+   "bytes": 21760,
+   "changed_since_20260930": false
+  }
+ ]
+}

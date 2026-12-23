@@ -1,0 +1,334 @@
+English	Français	source	sentences with the English term	places of each word	tag	label	remark
+category	catégorie	SGA 4, I, 0	8213	catégorie 8144	0014	categories-definition-category	
+category fibred in groupoids	catégorie fibrée en groupoïdes	SGA 1, VI	350	catégorie fibrée en groupoïdes 347	003T	categories-definition-fibred-groupoids	
+choice of pullbacks	clivage ; choix d'images inverses	SGA 1, VI : « clivage »	20	choix d'images inverses 4, choix de changements de base 5, clivage 9	02XN	categories-definition-pullback-functor-fibred-category	
+cocontinuous	foncteur cocontinu	SGA 4, III, 2.1	264	cocontinu 264	00XJ	sites-definition-cocontinuous	
+coequalizer	coégalisateur	usual word, no place looked up	107	coégalisateur 91	002A	categories-definition-coequalizers	
+cofiltered	cofiltrant	usual word, no place looked up	94	cofiltrant 80, cofiltré 3	04AZ	categories-definition-codirected	
+cofinal	cofinal	SGA 4, I, 8.1	106	cofinal 106	04E6	categories-definition-cofinal	
+colimit	colimite ; limite inductive	SGA 4, I, 2.6 : « limite inductive » ; « colimite » : [TV]	1481	limite inductive 613, colimite 848	002F	categories-definition-colimit	
+connected component	composante connexe	EGA IV, 4.5.2	205	composante connexe 201	027I	exercises-definition-connected-component	
+constructible	constructible	EGA 0_III, 9.1.2	581	constructible 579	005G	topology-definition-constructible	
+continuous functor	foncteur continu	SGA 4, III, 1.1	83	foncteur continu 80	00WV	sites-definition-continuous	
+coproduct	coproduit ; somme	[TG]	125	coproduit 95, somme 30	04AO	categories-definition-coproducts	
+covering	recouvrement	EGA 0_I, 3.1.2	3511	recouvrement 3361, revêtement 37	00VH	sites-definition-site	
+descent datum	donnée de descente	FGA, exp. 190, déf. 1.6	296	donnée de descente 292	03O7	etale-cohomology-definition-descent-datum	
+directed set	ensemble préordonné filtrant	SGA 4, I, 8.1.7	144	ensemble filtrant 33, ensemble préordonné filtrant 104, ensemble ordonné filtrant 3	00D3	categories-definition-directed-set	
+direct image	image directe	EGA 0_I, 3.4.1	560	image directe 553	008C	sheaves-section-presheaves-functorial	
+effective descent datum	donnée de descente effective	FGA, exp. 190	19	effective 19	023Z	descent-definition-effective	
+equalizer	égalisateur	[TG] ; SGA 4, I, 2.3 : « noyau » d'un couple	333	égalisateur 316	0028	categories-definition-equalizers	
+equivalence of categories	équivalence de catégories	SGA 1, I ; EGA IV, 21.13.13	233	équivalence de catégories 223	001J	categories-definition-equivalence-categories	
+essentially surjective	essentiellement surjectif	SGA 4, IV, 4.6.3	111	essentiellement surjectif 109	001C	categories-definition-faithful	
+extension by zero	prolongement par zéro ; extension par zéro	SGA 4, IV, 11.3.2	25	extension par zéro 6, prolongement par zéro 18	009Z	sheaves-section-open-immersions	
+fibred category	catégorie fibrée	SGA 1, VI	151	catégorie fibrée 150	02XM	categories-definition-fibred-category	
+fibre product	produit fibré	SGA 4, V bis, 3.0	815	produit fibré 763	001V	categories-definition-fibre-products	
+filtered	filtrant ; filtré	SGA 4, I, 2.7	797	filtrant 568, filtré 226	002V	categories-definition-directed	
+full subcategory	sous-catégorie pleine	SGA 1, VI	339	sous-catégorie pleine 334	001D	categories-definition-subcategory	
+fully faithful	pleinement fidèle	SGA 4, I, 1.4	452	pleinement fidèle 447	001C	categories-definition-faithful	
+functor	foncteur	EGA 0_I, 3.4.2	6212	foncteur 6129	001B	categories-definition-functor	
+generalization	générisation	EGA 0_I, 2.1.2	190	généralisation 84, générisation 90	027H	exercises-definition-closed	
+generic point	point générique	EGA 0_I, 2.1.2	962	point générique 957	004X	topology-definition-generic-point	
+gerbe	gerbe	SGA 4, IV, 7.2.6	157	gerbe 156	06QC	stacks-morphisms-definition-gerbe	
+groupoid	groupoïde	SGA 4, I, 6.5.1	1704	groupoïde 1689	0018	categories-definition-groupoid	
+hypercovering	hyperrecouvrement	Hodge III, 5.3.5	266	hyperrecouvrement 265	09VU	hypercovering-definition-hypercovering-variant	
+inverse image	image inverse ; image réciproque	SGA 4, IV, 3.1 ; EGA 0_I, 3.5.3 : « image réciproque »	59	image inverse 39, image réciproque 20	008C	sheaves-section-presheaves-functorial	
+inverse system	système projectif	EGA 0_I, 7.8.1	515	système projectif 511, système inverse 1	0031	categories-definition-directed-system	
+irreducible component	composante irréductible	EGA 0_I, 2.1.6	1086	composante irréductible 1082	027G	exercises-definition-irreducible-component	
+left adjoint	adjoint à gauche	SGA 4, I, 2.10	309	adjoint à gauche 302	0037	categories-definition-adjoint	
+left exact	exact à gauche	SGA 4, I, 2.4.1	133	exact à gauche 133	0034	categories-definition-exact	
+limit	limite	SGA 4, I, 2.2.1 : « limite projective »	1801	limite 1776	002E	categories-definition-limit	
+localization of a site	localisation d'un site	SGA 4, IV, 5.4	41	localisation 41	00XZ	sites-section-localize	
+locally ringed space	espace localement annelé	[Du] ; EGA 0_I, 5.5.1 : « espace annelé en anneaux locaux »	134	espace localement annelé 46, espace annelé en anneaux locaux 88	01HB	schemes-definition-locally-ringed-space	
+monoidal category	catégorie monoïdale	[To]	85	catégorie monoïdale 66	0FFK	categories-definition-monoidal-category	
+morphism of topoi	morphisme de topos	SGA 4, IV, 3.1	217	morphisme de topos 216	00XA	sites-definition-topos	
+natural transformation	transformation naturelle	[Du] ; SGA 4, XVIII, 1.4.6 : « morphisme de foncteurs »	46	transformation naturelle 46	001I	categories-definition-transformation-functors	
+nowhere dense	nulle part dense	[TG] ; EGA 0_I, 2.1.1 : « rare »	81	nulle part dense 77	03HN	topology-definition-nowhere-dense	
+opposite category	catégorie opposée	SGA 4, V, 8.2.0	12	catégorie opposée 12	001M	categories-definition-opposite	
+point of a topos	point d'un topos	SGA 4, IV, 6.1	10	point du topos 10	00Y4	sites-definition-point-topos	
+presheaf	préfaisceau	SGA 4, I, 1.4.1	804	préfaisceau 787	02X6	categories-definition-presheaf	
+profinite	profini	SGA 4, IV, 2.7.2	100	profini 98	08ZX	topology-definition-profinite	
+pushout	somme amalgamée	EGA 0_IV, 18.2.7	244	somme amalgamée 214, carré cocartésien 9	0026	categories-definition-pushouts	
+quasi-compact	quasi-compact	EGA 0_I, 2.1.3	3629	quasi-compact 3594	005A	topology-definition-quasi-compact	
+refinement	raffinement	SGA 4, II, 1.1.1	109	raffinement 92	00VT	sites-definition-morphism-coverings	
+representable	représentable	SGA 4, I, 1.4.1	1514	représentable 1475	001Q	categories-definition-representable-functor	
+ringed space	espace annelé	EGA 0_I, 4.1.1	618	espace annelé 610	0091	sheaves-definition-ringed-space	
+ringed topos	topos annelé	SGA 4, IV, 11.1.1	49	topos annelé 49	01D3	sites-modules-definition-ringed-topos	
+setoid	setoïde	our own	92	setoïde 82	02XZ	categories-definition-setoid	
+sheaf	faisceau	EGA 0_I, 3.1.2	4839	faisceau 4797	006T	sheaves-definition-sheaf	
+sheafification	faisceautisation ; faisceau associé	EGA 0_I, 3.5.6 : « faisceau associé » ; « faisceautisation » : [TV]	371	faisceau associé 224, faisceautisation 108, faisceautisé 27	00WG	sites-definition-associated-sheaf	
+sieve	crible	SGA 4, I, 4.1	55	crible 55	00YX	sites-definition-sieve	
+site	site	SGA 4, II, 1.1.5	3781	site 3763	03NH	etale-cohomology-definition-site	
+skyscraper sheaf	faisceau gratte-ciel	SGA 4, IX, 4.4.2	24	faisceau gratte-ciel 24	009A	sheaves-definition-skyscraper-sheaf	
+sober	sobre	SGA 4, IV, 4.2.1	91	sobre 90	004X	topology-definition-generic-point	
+specialization	spécialisation	EGA 0_I, 2.1.2	487	spécialisation 483	027H	exercises-definition-closed	
+spectral space	espace spectral	usual word, no place looked up	91	espace spectral 89	08YG	topology-definition-spectral-space	
+stack	champ	SGA 4, XVIII, 1.4.5	1367	champ 1300	026F	stacks-definition-stack	
+stackification	champification ; champ associé	our own ; « champ associé » : [TV]	32	champ associé 7, champification 24	02ZM	stacks-section-stackify	
+stack in groupoids	champ en groupoïdes	SGA 4, XVIII, 1.4.5	119	champ en groupoïdes 118	02ZI	stacks-definition-stack-in-groupoids	
+stalk	fibre ; germe	EGA I, 10.1.6 ; SGA 4, IV, 6.8 ; « germe » : Tôhoku, p. 160	713	germe 190, fibre 507	040R	etale-cohomology-definition-stalk	
+stratification	stratification	SGA 7, XIV, 1.3.5	124	stratification 123	09Y1	topology-definition-stratification	
+structure sheaf	faisceau structural	EGA 0_I, 4.1.1	189	faisceau structural 187	04HS	etale-cohomology-definition-structure-sheaf	
+topos	topos	SGA 4, IV, 1.1	972	topos 968	00XA	sites-definition-topos	
+torsor	torseur	SGA 4, IV, 5.9 ; EGA IV, 16.5.14	82	torseur 76	02FO	cohomology-definition-torsor	
+algebraic closure	clôture algébrique	EGA II, 7.1.2	171	clôture algébrique 149, fermeture algébrique 2	09GS	fields-definition-algebraic-closure	
+annihilator	annulateur	EGA 0_I, 1.7.4	161	annulateur 159	0H2H	modules-definition-annihilator-sheaf	
+Artinian	artinien	EGA III, 2.5.1	233	artinien 232	00J5	algebra-definition-artinian	
+associated prime	idéal premier associé	EGA IV, 3.1.1 ; [Pe], 5.2	205	idéal premier associé 203	00LA	algebra-definition-associated	
+base change	changement de base	SGA 4, XII, 5.1	3168	changement de base 3149	05G4	algebra-definition-base-change	
+Brauer group	groupe de Brauer	SGA 4½, [Arcata]	28	groupe de Brauer 26	074L	brauer-definition-brauer-group	
+Cohen-Macaulay	de Cohen--Macaulay	EGA 0_IV, 16.5.1	420	Cohen-Macaulay 390	00N3	algebra-definition-CM	
+complete intersection	intersection complète	SGA 6, VII	434	intersection complète 434	09Q3	dpa-definition-lci	
+completion	complété	EGA 0_I, 7.2.3	817	complété 806	00M9	algebra-section-completion	
+cotangent complex	complexe cotangent	SGA 6 ; SGA 4, XVIII, 1.2.9	72	complexe cotangent 72	08PN	cotangent-definition-cotangent-complex-ring-map	
+Dedekind domain	anneau de Dedekind	EGA III, 7.4.3	51	anneau de Dedekind 51	034W	algebra-definition-dedekind-domain	
+depth	profondeur	EGA 0_IV, 16.4.5	140	profondeur 140	00LI	algebra-definition-depth	
+derivation	dérivation	EGA 0_IV, 20.1.2	98	dérivation 96	00RN	algebra-definition-derivation	
+discrete valuation ring	anneau de valuation discrète	EGA II, 7.1	434	anneau de valuation discrète 421	00IE	algebra-definition-value-group	
+divided power structure	structure de puissances divisées	Weil II, 5.1.1	92	structure de puissances divisées 87, structure à puissances divisées 2, structure d'idéal à puissances divisées 1	07GL	dpa-definition-divided-powers	
+domain	anneau intègre	EGA IV, 5.4.3	796	anneau intègre 505, intègre 190, domaine 15	09FE	fields-definition-domain	
+embedded associated prime	idéal premier associé immergé	EGA IV, 3.1.1 ; [Pe], 23.17	38	immergé 36	02M5	algebra-definition-embedded-primes	
+excellent	excellent	EGA IV, 7.8.2	74	excellent 73	07QT	more-algebra-definition-excellent	
+faithfully flat	fidèlement plat	EGA 0_I, 6.4.1	481	fidèlement plat 477	00HB	algebra-definition-flat	
+finite locally free	localement libre de type fini, de rang fini (modules) ; fini localement libre (morphismes)	EGA 0_I, 5.4.1	916	localement libre de type fini 353, fini localement libre 366, localement libre fini 8, localement libre de rang fini 162	00NW	algebra-definition-locally-free	
+finite presentation	présentation finie	EGA IV, 1.4	2775	présentation finie 2766	00F3	algebra-definition-finite-type	
+finite ring map	morphisme d'anneaux fini	EGA II, 6.1.1	73	fini 72	0563	algebra-definition-finite-ring-map	
+finite type	type fini	EGA 0_I, 1.0.5	4290	type fini 4277	00F3	algebra-definition-finite-type	
+flat	plat	EGA 0_I, 6.1.1	5640	plat 5606	00HB	algebra-definition-flat	
+fraction field	corps des fractions	EGA I, 7.1.5	552	corps des fractions 542, corps de fractions 8	09FJ	fields-example-quotient-field	
+free module	module libre	EGA 0_I, 5.4.1	231	libre 216	01D9	more-algebra-definition-simple-functors	
+Galois extension	extension galoisienne	SGA 1, VIII	80	extension galoisienne 62	09I0	fields-definition-galois	
+going down	descente	usual word, no place looked up	74	descente 67	00HV	algebra-definition-going-up-down	
+going up	montée	usual word, no place looked up	40	montée 39	00HV	algebra-definition-going-up-down	
+Gorenstein	de Gorenstein	usual word, no place looked up	241	Gorenstein 240	0AWW	duality-definition-gorenstein	
+G-ring	G-anneau	our own	125	G-anneau 125	07GH	more-algebra-definition-G-ring	
+height	hauteur	EGA 0_IV, 16.1.3	96	hauteur 96	00KF	algebra-definition-height	
+henselian	hensélien	EGA IV, 18.5.8	344	hensélien 343	04GF	algebra-definition-henselian	
+henselization	hensélisé ; hensélisation (l'opération)	EGA IV, 18.6.7	141	hensélisé 140	04GQ	algebra-definition-henselization	
+injective module	module injectif	Tôhoku, 1.10	41	injectif 41	0A5R	more-algebra-section-injective-dimension	
+integral closure	clôture intégrale ; fermeture intégrale	EGA 0_IV, 23.1.2 ; EGA II, 6.3.2 : « fermeture intégrale »	316	clôture intégrale 309, fermeture intégrale 5	00GP	algebra-definition-integral-closure	
+integrally closed	intégralement clos	EGA 0_I, 4.1.4	59	intégralement clos 59	00GP	algebra-definition-integral-closure	
+integral ring map	morphisme d'anneaux entier	EGA 0_I, 1.0.5 et EGA II, 6.1.1 : « entier »	546	entier 226, intégral 297	00GI	algebra-definition-integral-ring-map	
+Jacobson	anneau, espace de Jacobson	EGA IV, 10.4.1	276	Jacobson 275	01P2	properties-definition-jacobson	
+Japanese	japonais	EGA 0_IV, 23.1.1	48	japonais 48	032F	algebra-definition-N	
+Koszul complex	complexe de Koszul	SGA 6, III	106	complexe de Koszul 105	062K	modules-definition-koszul	
+Krull dimension	dimension de Krull	EGA 0_IV, 16.1.1	19	dimension de Krull 19	00KE	algebra-definition-Krull	
+length	longueur	EGA 0_III, 11.1.8	436	longueur 432	02LY	algebra-definition-length	
+localization	localisation (l'opération) ; localisé (l'anneau)	[Pe], 7.45 ; « localisé » : EGA 0_IV, 22.5.8	979	localisation 798, localisé 178	00CO	algebra-definition-localization	
+local ring	anneau local	EGA 0_I, 5.5.1	2089	anneau local 1988	07BI	algebra-definition-local-ring	
+Mittag-Leffler	Mittag-Leffler	EGA 0_III, 13.1.2	183	Mittag-Leffler 183	0595	algebra-definition-ML-system	
+module of differentials	module des différentielles	EGA 0_IV, 20.4.3	178	module des différentielles 49, module de différentielles 18, faisceau de différentielles 16, faisceau des différentielles 25, différentielles 70	07BK	algebra-definition-differentials	
+multiplicative subset	partie multiplicative	EGA 0_I, 1.2.2	136	système multiplicatif 3, partie multiplicative 127, ensemble multiplicatif 3, sous-ensemble multiplicatif 3	00CN	algebra-definition-multiplicative-subset	
+Nagata	anneau de Nagata	EGA IV, 7.7.2 dit « universellement japonais »	226	Nagata 223	033S	properties-definition-nagata	
+naive cotangent complex	complexe cotangent naïf	our own	111	complexe cotangent naïf 111	07BN	algebra-definition-naive-cotangent-complex	
+Noetherian	noethérien	EGA 0_I, 1.3.5	3360	noethérien 3348	00FM	algebra-section-Noetherian	
+normal domain	anneau intègre normal	EGA 0_I, 4.1.4 : « intègre et intégralement clos »	144	anneau intègre normal 108, intègre normal 5, intègre et normal 1, anneau normal intègre 18	0309	algebra-definition-domain-normal	
+perfect field	corps parfait	EGA 0_IV, 19.6.1	21	corps parfait 20	030Y	algebra-definition-perfect	
+prime ideal	idéal premier	EGA 0_I, 7.4.2	552	idéal premier 550	00DY	algebra-section-spectrum-ring	
+principal ideal domain	anneau principal	usual word, no place looked up	37	anneau principal 35, principal 2	034U	algebra-definition-PID	
+projective module	module projectif	Tôhoku, 1.10	106	projectif 105	05CE	algebra-definition-projective	
+purely inseparable	purement inséparable ; radiciel (corps)	[Du2], rappels et notations	242	purement inséparable 237, radiciel 5	09HE	fields-definition-purely-inseparable	
+quasi-regular sequence	suite quasi-régulière	EGA 0_IV, 15.1.7	55	suite quasi-régulière 51	061P	algebra-definition-quasi-regular-sequence	
+ramification index	indice de ramification	SGA 7, XXI, 5.5	48	indice de ramification 48	09E4	more-algebra-definition-extension-discrete-valuation-rings	
+reduced ring	anneau réduit	usual word, no place looked up	37	anneau réduit 36	00GV	algebra-definition-ring-normal	
+Rees algebra	algèbre de Rees	[Dat], 2.9	21	algèbre de Rees 21	052Q	algebra-definition-blow-up	
+regular local ring	anneau local régulier	EGA 0_IV, 17.1.3	173	anneau local régulier 167	00KU	algebra-definition-regular-local	
+regular sequence	suite régulière	EGA 0_IV, 15.1.7	289	suite régulière 276	00LF	algebra-definition-regular-sequence	
+residue field	corps résiduel	EGA 0_I, 5.5.1	694	corps résiduel 689	07BI	algebra-definition-local-ring	
+separable	séparable	EGA 0_IV, 19.6.1	760	séparable 757	09H1	fields-definition-separable	
+skew field	corps gauche	SGA 4½, [Arcata]	32	corps gauche 32	0740	brauer-definition-skew-field	
+spectrum	spectre	EGA I, 1.1.1	593	spectre 590	00DZ	algebra-definition-spectrum-ring	
+standard open	ouvert standard ; ouvert principal	[Dat], 1.2.4 et [Br] : « ouvert principal »	148	ouvert principal 44, ouvert standard 102	00E1	algebra-definition-Zariski-topology	
+strict henselization	hensélisé strict	EGA IV, 18.8.7	144	hensélisé strict 144	04GQ	algebra-definition-henselization	
+support	support	EGA 0_I, 1.7.1	645	support 645	00L1	algebra-definition-support-module	
+system of parameters	système de paramètres	EGA 0_IV, 16.3.6	64	système de paramètres 64	00KU	algebra-definition-regular-local	
+torsion free	sans torsion	EGA 0_I, 6.3.4	130	sans torsion 128	0AVR	divisors-definition-torsion	
+transcendence degree	degré de transcendance	EGA IV, 3.4.9	83	degré de transcendance 82	030G	fields-definition-transcendence-degree	
+uniformizer	uniformisante	SGA 7, XXI, 5.5	92	uniformisante 91	09DZ	algebra-definition-uniformizer	
+unique factorization domain	anneau factoriel	EGA IV, 21.6.9	67	anneau factoriel 45, factoriel 22	034S	algebra-definition-UFD	
+universally catenary	universellement caténaire	EGA IV, 5.6.2	135	universellement caténaire 133	00NL	algebra-definition-universally-catenary	
+valuation ring	anneau de valuation	EGA II, 7.1	236	anneau de valuation 236	00I9	algebra-definition-valuation-ring	
+weakly associated prime	idéal premier faiblement associé	Picavet 1970, p. 81	33	faiblement associé 33	0547	algebra-definition-weakly-associated	
+weakly étale	faiblement étale	usual word, no place looked up	129	faiblement étale 129	092B	more-algebra-definition-weakly-etale	
+abelian category	catégorie abélienne	Tôhoku, 1.4	578	catégorie abélienne 574	0109	homology-definition-abelian-category	
+acyclic	acyclique	SGA 4, XV, 1.7	332	acyclique 323	010Z	homology-definition-quasi-isomorphism	
+classical generator	générateur classique	our own	19	générateur classique 19	09SJ	derived-definition-generators	
+cokernel	conoyau	Tôhoku, 1.3	439	conoyau 433	0106	homology-definition-kernel	
+compact object	objet compact	[TVa]	100	objet compact 100	07LS	derived-definition-compact-object	
+complex	complexe	Verdier, p. 71	5368	complexe 5278	010V	homology-section-complexes	
+cone	cône	Verdier, p. 83	201	cône 198	014E	derived-definition-cone	
+coskeleton	cosquelette	SGA 4, V, 7.1.1	19	cosquelette 19	0AMA	simplicial-section-coskeleton	
+derived category	catégorie dérivée	Verdier, p. 22	1596	catégorie dérivée 1575	05RU	derived-definition-unbounded-derived-category	
+derived functor	foncteur dérivé	Tôhoku, 2.3	193	foncteur dérivé 192	0157	derived-definition-derived-functor	
+derived tensor product	produit tensoriel dérivé	SGA 6, 0, 2.8	79	produit tensoriel dérivé 79	06YH	cohomology-definition-derived-tor	
+differential graded algebra	algèbre différentielle graduée	[To], introduction ; Weil II, 4.5.4	272	algèbre différentielle graduée 269	061V	dga-definition-dga	
+differential graded module	module différentiel gradué	usual word, no place looked up	78	module différentiel gradué 78	09JI	dga-definition-dgm	
+distinguished triangle	triangle distingué	Verdier, p. 26	788	triangle distingué 774	09K8	dga-definition-distinguished-triangle	
+double complex	complexe double ; bicomplexe	EGA 0_III, 11.2.1 et Tôhoku, p. 146 : « bicomplexe » ; Verdier, p. 246 : « double complexe »	158	complexe double 78, bicomplexe 64	012Y	homology-definition-double-complex	
+dualizing complex	complexe dualisant	SGA 5, I	553	complexe dualisant 551	0A87	duality-definition-dualizing-scheme	
+enough injectives	assez d'injectifs ; suffisamment d'injectifs	SGA 6, II, 3 ; « suffisamment » : SGA 4, I, 7.13	97	suffisamment d'injectifs 30, suffisamment d'objets injectifs 2, assez d'injectifs 64	0138	homology-definition-enough-injectives	
+exact couple	couple exact	SGA 5, V	15	couple exact 15	011Q	homology-definition-exact-couple	
+filtration	filtration	EGA 0_III, 11.1.1	348	filtration 346	0121	homology-definition-filtered	
+finite tor dimension	dimension de Tor finie ; Tor-dimension finie	SGA 6, III, 3 : « tor-dimension finie »	135	dimension de Tor finie 95, Tor-dimension finie 30, dimension Tor finie 6	08CG	cohomology-definition-tor-amplitude	
+homotopy colimit	colimite homotopique	[To]	28	colimite homotopique 28	090Z	derived-definition-derived-colimit	
+homotopy equivalence	équivalence d'homotopie ; homotopisme	Verdier, 2.5.11 : « homotopisme »	81	équivalence d'homotopie 72, homotopisme 7	010X	homology-definition-homotopy-equivalent	
+injective hull	enveloppe injective	SGA 2, IV	71	enveloppe injective 71	08Y2	dualizing-definition-injective-hull	
+injective resolution	résolution injective	Tôhoku, p. 143	133	résolution injective 126	013I	derived-definition-injective-resolution	
+kernel	noyau	Tôhoku, 1.3	1317	noyau 1311	0106	homology-definition-kernel	
+K-flat	K-plat	[TG]	257	K-plat 255	06Y9	cohomology-definition-K-flat	
+K-injective	K-injectif	usual word, no place looked up	306	K-injectif 303	070H	derived-definition-K-injective	
+local cohomology	cohomologie locale	SGA 2, titre	169	cohomologie locale 166	0DWP	local-cohomology-section-introduction	
+perfect complex	complexe parfait	SGA 6, I	577	parfait 330, complexe parfait 243	08CM	cohomology-definition-perfect	
+pseudo-coherent	pseudo-cohérent	SGA 6, I	563	pseudo-cohérent 558	08CB	cohomology-definition-pseudo-coherent	
+quasi-isomorphism	quasi-isomorphisme	Verdier, p. 18	688	quasi-isomorphisme 681	010Z	homology-definition-quasi-isomorphism	
+Serre subcategory	sous-catégorie de Serre	- ; Tôhoku et SGA 4½, [C.D.] : « sous-catégorie épaisse »	181	sous-catégorie de Serre 181	02MO	homology-definition-serre-subcategory	
+shift	décalage ; translation	SGA 7, XX	131	décalé 17, décalage 86, translaté 7, translation 16	09MG	homology-definition-graded-shift	
+short exact sequence	suite exacte courte	SGA 4, XVII, 1.1.5	1287	suite exacte courte 1240	010E	homology-definition-exact	
+simplicial object	objet simplicial	SGA 4, V bis, 1.2.6	301	objet simplicial 293	016A	simplicial-definition-simplicial-object	
+snake lemma	lemme du serpent	SGA 5, V	50	lemme du serpent 49	010H	homology-lemma-snake	
+spectral sequence	suite spectrale	Verdier, 4.3.3	569	suite spectrale 563	011N	homology-definition-spectral-sequence	
+split	scindé	[La], 19.1	390	scindé 346, déployé 6	010F	homology-definition-ses-split	
+tor amplitude	amplitude de Tor ; Tor-amplitude	our own ; SGA 6, I, 4 : « amplitude parfaite »	253	amplitude de Tor 212, Tor-amplitude 37, amplitude Tor 2	08CG	cohomology-definition-tor-amplitude	
+total complex	complexe total ; complexe simple associé	[To]	60	complexe total 51, complexe simple associé 7	012Z	homology-definition-associated-simple-complex	
+triangulated category	catégorie triangulée	Verdier, p. 110	334	catégorie triangulée 325	0145	derived-definition-triangulated-category	
+truncation	troncation ; troncature	SGA 6, I ; SGA 4, XVII, 1.1.13	86	troncation 46, troncature 37, tronqué 1	0118	homology-section-truncations	
+abelian variety	variété abélienne	SGA 7, IX, 2.5	36	variété abélienne 36	03RO	groupoids-definition-abelian-variety	
+affine morphism	morphisme affine	EGA II, 1.6.1	268	affine 267	01S6	morphisms-definition-affine	
+affine scheme	schéma affine	EGA I, 1.7.1	1392	schéma affine 1377	01HW	schemes-definition-affine-scheme	
+ample	ample	EGA II, 4.5.3	468	ample 465	01PS	properties-definition-ample	
+big site	gros site ; grand site	SGA 4, IV, 2.5 : « gros site »	297	grand site 192, gros site 104	020T	topologies-definition-big-small-Zariski	
+birational	birationnel	EGA I, 2.2.9	123	birationnel 123	01RO	morphisms-definition-birational	
+blowing up	éclatement ; éclaté	EGA II, 8.1.3	795	éclatement 718, éclaté 30	01OG	divisors-definition-blow-up	
+Chow group	groupe de Chow	SGA 6, III	79	groupe de Chow 77	02RW	chow-definition-rational-equivalence	
+closed immersion	immersion fermée	EGA I, 4.2.1	1371	immersion fermée 1349	0ANP	formal-spaces-definition-closed-immersion	
+closed subscheme	sous-schéma fermé	EGA IV, 6.2.3	1300	sous-schéma fermé 1179	01IO	schemes-definition-immersion	
+coherent sheaf	faisceau cohérent	EGA 0_I, 5.3.1	435	cohérent 433	01BV	modules-definition-coherent	
+conormal sheaf	faisceau conormal	EGA IV, 16.1.2	103	conormal 103	01R2	morphisms-definition-conormal-sheaf	
+curve	courbe	EGA II, 7.4	788	courbe 778	0A23	varieties-definition-curve	
+cycle	cycle	SGA 6, 0	366	cycle 347	02QR	chow-definition-cycles	
+different	différente	SGA 5, X	315	différente 194	0BW4	discriminant-definition-different	
+dominant	dominant	EGA I, 2.2.6	179	dominant 177	01RJ	morphisms-definition-dominant	
+effective Cartier divisor	diviseur de Cartier effectif	SGA 4, IX, 3.3.1 ; EGA IV, 21.1.6 et FGA, exp. 221 : « diviseur positif »	477	diviseur de Cartier effectif 476	01WR	divisors-definition-effective-Cartier-divisor	
+equivalence relation	relation d'équivalence	EGA I, 7.1.1 ; FGA, exp. 212	219	relation d'équivalence 217	022P	groupoids-definition-equivalence-relation	
+étale	étale	EGA IV, 17.3.1	6139	étale 6124	00U1	algebra-definition-etale	
+étale neighbourhood	voisinage étale	SGA 4, VIII, 4.5	375	voisinage étale 374	03PO	etale-cohomology-definition-geometric-point	
+exceptional divisor	diviseur exceptionnel	Weil II, 4.3.1	66	diviseur exceptionnel 65	01OG	divisors-definition-blow-up	
+fibre	fibre	EGA IV, 4.5	2935	fibre 2847	01K0	schemes-definition-fibre	
+first Chern class	première classe de Chern	SGA 6	21	première classe de Chern 21	0FDW	chow-definition-first-chern-class	
+flattening stratification	stratification de platification	our own	13	stratification de platification 10	05P7	flat-definition-flattening-stratification	
+formally smooth	formellement lisse	EGA IV, 17.1.1	352	formellement lisse 344	02H0	more-morphisms-definition-formally-smooth	
+fppf covering	recouvrement fppf	SGA 4, XVII, 6.3 (la topologie)	270	recouvrement fppf 265	021M	topologies-definition-fppf-covering	
+fpqc covering	recouvrement fpqc	SGA 4, XVII, 6.1.1 (la topologie)	303	recouvrement fpqc 295	03NW	etale-cohomology-definition-fpqc-covering	
+function field	corps des fonctions	EGA I, 8.2.1 et EGA II, 2.5.5 : « corps des fonctions rationnelles »	94	corps de fonctions 94	01RW	morphisms-definition-function-field	
+genus	genre	SGA 5, X	290	genre 286	0BY7	curves-definition-genus	
+geometrically irreducible	géométriquement irréductible	EGA IV, 4.5.2	200	géométriquement irréductible 199	0DMU	spaces-over-fields-definition-geometrically-irreducible	
+geometric quotient	quotient géométrique	[Br] ; [BR]	3	quotient géométrique 3	04AE	groupoids-quotients-definition-geometric	
+groupoid scheme	schéma en groupoïdes	usual word, no place looked up	173	schéma en groupoïdes 166, groupoïde en schémas 1	0231	groupoids-definition-groupoid	
+group scheme	schéma en groupes	SGA 5, VII, 6	190	schéma en groupes 189	022S	groupoids-definition-group-scheme	
+Hilbert polynomial	polynôme de Hilbert	SGA 6, XIII	47	polynôme de Hilbert 47	09CA	algebra-definition-hilbert-polynomial	
+immersion	immersion	EGA I, 4.2.1	2610	immersion 2599	01IO	schemes-definition-immersion	
+infinitesimal	infinitésimal	EGA IV, 16.1.2	114	infinitésimal 113	04EW	more-morphisms-section-thickenings	
+integral scheme	schéma intègre	EGA I, 2.1.8 et 5.4.7 (préschéma intègre)	151	schéma intègre 148	01OK	properties-definition-integral	
+intersection number	nombre d'intersection	SGA 6, X, 4.1	19	nombre d'intersection 19	0EDF	spaces-over-fields-definition-intersection-number	
+intersect properly	se couper proprement	usual word, no place looked up	46	se coupent proprement 46	0AZQ	intersection-definition-proper-intersection	
+invertible sheaf	faisceau inversible	EGA 0_I, 5.4.1	538	inversible 538	01CS	modules-definition-invertible	
+local complete intersection	intersection complète locale ; localement d'intersection complète	SGA 6, VIII, 1	271	intersection complète locale 177, localement d'intersection complète 87, localement intersection complète 6	09Q3	dpa-definition-lci	
+minimal model	modèle minimal	SGA 7, I, 3.2 et 5.1	37	modèle minimal 37	0C2V	models-definition-minimal-model	
+node	nœud	- ; SGA 4, IX, 3.7 : « point double ordinaire »	51	nœud 48	0C1W	curves-definition-multicross	
+normal bundle	fibré normal	SGA 4½, [Cycle]	11	fibré normal 11	0636	divisors-definition-normal-cone	
+normal cone	cône normal	[TG]	7	cône normal 6	0636	divisors-definition-normal-cone	
+normal crossings divisor	diviseur à croisements normaux	SGA 5, I, 3.1.5	30	croisements normaux 30	0BSF	etale-definition-normal-crossings	
+normalization	normalisation ; normalisé	EGA II, 6.3.8 : « normalisé »	332	normalisation 319, normalisé 9	035N	morphisms-definition-normalization	
+open immersion	immersion ouverte	EGA I, 4.2.1	633	immersion ouverte 626	01HE	schemes-definition-immersion-locally-ringed-spaces	
+open subscheme	sous-schéma ouvert	SGA 7, XXII, 3	673	sous-schéma ouvert 661	01IO	schemes-definition-immersion	
+Picard group	groupe de Picard	FGA, exp. 232	81	groupe de Picard 80	01CX	modules-definition-pic	
+principal homogeneous space	espace principal homogène	SGA 1, V ; EGA IV, 16.5.14 : « espace homogène principal »	24	espace principal homogène 21, espace homogène principal 3	049A	groupoids-definition-principal-homogeneous-space	
+projective space	espace projectif	EGA II, 4.2.6	79	espace projectif 62	01NF	constructions-definition-projective-space	
+proper	propre	EGA II, 5.4.1	2408	propre 2386	0AM6	formal-spaces-definition-proper	
+quasi-coherent	quasi-cohérent	EGA 0_I, 5.1.3	2882	quasi-cohérent 2858	07IS	crystalline-definition-modules	
+quasi-finite	quasi-fini	EGA II, 6.2.3	1028	quasi-fini 1026	00PL	algebra-definition-quasi-finite	
+quasi-projective	quasi-projectif	EGA II, 5.3.1	72	quasi-projectif 72	01VW	morphisms-definition-quasi-projective	
+quasi-separated	quasi-séparé	EGA IV, 1.2.1	1451	quasi-séparé 1448	0AJ7	formal-spaces-definition-separated	
+rationally equivalent	rationnellement équivalent	SGA 5, VII	49	rationnellement équivalent 48	02RW	chow-definition-rational-equivalence	
+rational map	application rationnelle	EGA I, 7.1.2	60	application rationnelle 60	01RS	morphisms-definition-rational-map	
+regular immersion	immersion régulière	EGA IV, 16.9.2	106	immersion régulière 98	063J	divisors-definition-regular-immersion	
+relative dimension	dimension relative	EGA IV, 17.10.1	434	dimension relative 433	0DRL	stacks-geometry-definition-relative-dimension-for-stacks	
+relative dualizing complex	complexe dualisant relatif	usual word, no place looked up	84	complexe dualisant relatif 84	0E2T	duality-definition-relative-dualizing-complex	
+resolution of singularities	résolution des singularités	SGA 4, XIX	26	résolution des singularités 26	0BGK	resolve-definition-resolution	
+scheme	schéma	EGA I, 2.1.2 : « préschéma » (voir les notations)	16535	schéma 16421	01IJ	schemes-definition-scheme	
+scheme theoretic image	image schématique	FGA, exp. 236, 5.5 ; EGA I, 9.5.3 : « image fermée »	211	image schématique 211	01R7	morphisms-definition-scheme-theoretic-image	
+semistable reduction	réduction semi-stable	SGA 7, IX, 0.2	48	réduction semi-stable 48	0CDH	models-definition-semistable	
+separated	séparé	EGA I, 5.4.1	1589	séparé 1586	01KK	schemes-definition-separated	
+smooth	lisse	EGA IV, 17.3.1	3094	lisse 3084	00T2	algebra-definition-smooth	
+Stein factorization	factorisation de Stein	EGA III, 4.3.3	30	factorisation de Stein 30	03GX	more-morphisms-section-stein-factorization	
+strict transform	transformée stricte	[Be] ; SGA 7, X, 2.6 : « transformé pur »	178	transformée stricte 170	080D	divisors-definition-strict-transform	
+syntomic	syntomique	[Et], 1	409	syntomique 409	00SL	algebra-definition-lci	
+thickening	épaississement	[TG] ; [CL]	687	épaississement 687	04EX	more-morphisms-definition-thickening	
+trace map	morphisme trace ; application trace	SGA 4, XVIII, 2	79	application trace 27, morphisme trace 46, trace 6	0AWG	duality-section-trace	
+universal homeomorphism	homéomorphisme universel	EGA IV, 2.4.2	196	homéomorphisme universel 196	04DD	morphisms-definition-universal-homeomorphism	
+universally closed	universellement fermé	EGA II, 5.4.9	326	universellement fermé 324	01KB	schemes-definition-universally-closed	
+universally injective	universellement injectif ; radiciel (schémas)	EGA I, 3.5.4 : « universellement injectif, ou radiciel »	307	universellement injectif 282, radiciel 22	01S3	morphisms-definition-universally-injective	
+unramified	non ramifié	EGA IV, 17.3.1	810	non ramifié 799	00UT	algebra-definition-unramified	
+valuative criterion	critère valuatif	EGA II, 7.2	166	critère valuatif 166	01KA	schemes-section-valuative-criterion-universal-closedness	
+variety	variété	FAC ; GAGA	784	variété 783	03RE	etale-cohomology-definition-variety	
+vector bundle	fibré vectoriel	EGA II, 1.7.8	72	fibré vectoriel 70	01M2	constructions-definition-vector-bundle	
+very ample	très ample	EGA II, 4.4.2	49	très ample 49	01VM	morphisms-definition-very-ample	
+Weil divisor	diviseur de Weil	Weil II, 1.8.9	69	diviseur de Weil 69	0BE2	divisors-definition-Weil-divisor	
+{\v C}ech complex	complexe de Čech	usual word, no place looked up	173	complexe de Čech 1	01ED	cohomology-section-cech	
+cohomology with compact support	cohomologie à support propre	SGA 4, XVII, 5.1.9 : « à support propre »	22	support compact 8, support propre 14	0GJZ	more-etale-definition-cohomology-compact-support	
+constructible sheaf	faisceau constructible	SGA 4, IX, 2.3	146	constructible 145	03RW	etale-cohomology-definition-constructible	
+crystal	cristal	Weil II, 1.2.10 ; [CL]	53	cristal 53	07IS	crystalline-definition-modules	
+crystalline site	site cristallin	[CL]	22	site cristallin 22	07IG	crystalline-definition-crystalline-site	
+cycle class	classe de cycle	SGA 6 ; SGA 4½, [Cycle] : « classe de cohomologie associée à un cycle »	30	classe de cycle 29	0FHA	weil-section-axioms	
+de Rham complex	complexe de de Rham	Hodge II, 2.2	58	complexe de de Rham 58	0FKQ	modules-definition-de-rham-complex-morphism-ringed-spaces	
+étale cohomology	cohomologie étale	SGA 4½, [Arcata]	265	cohomologie étale 264	03N2	etale-cohomology-section-introduction	
+finite locally constant	localement constant fini ; fini localement constant	SGA 4, IX, 2.4	40	localement constant fini 21, localement constant de valeur finie 7, fini localement constant 11	03RU	etale-cohomology-definition-finite-locally-constant	
+Fourier-Mukai functor	foncteur de Fourier-Mukai	usual word, no place looked up	32	foncteur de Fourier-Mukai 31	0FYQ	equiv-definition-fourier-mukai-functor	
+Frobenius	morphisme de Frobenius	SGA 4½, [Rapport]	78	Frobenius 77	03SM	varieties-definition-absolute-frobenius	
+fundamental group	groupe fondamental	SGA 1, V	69	groupe fondamental 69	0BNC	pione-definition-fundamental-group	
+Galois category	catégorie galoisienne	SGA 1, V	17	catégorie galoisienne 17	0BMY	pione-definition-galois-category	
+Galois cohomology	cohomologie galoisienne	SGA 4, VIII, 2.3	10	cohomologie galoisienne 10	0A2M	etale-cohomology-section-galois-cohomology	
+geometric point	point géométrique	SGA 4, VIII, 3.1	371	point géométrique 370	03PO	etale-cohomology-definition-geometric-point	
+Hodge filtration	filtration de Hodge	Hodge II, 2.2.1	4	filtration de Hodge 4	0FM8	derham-definition-hodge-filtration	
+Künneth formula	formule de Künneth	EGA III, 6.7.3	30	Künneth 30	0F13	etale-cohomology-section-kunneth	
+L-function	fonction L	SGA 5, XV, 3 ; SGA 4½, [Rapport]	2	fonction L 2	03UU	trace-section-L-function	
+lisse sheaf	faisceau lisse	Weil II, 1.3.13	19	lisse 18	03UM	trace-definition-l-adic-sheaf	
+locally acyclic	localement acyclique	SGA 4, XV, 1.11	14	localement acyclique 14	0GJP	etale-cohomology-definition-locally-acyclic	
+pro-étale	pro-étale	SGA 7, IX, 5.5 (type pro-étale)	132	pro-étale 132	0966	proetale-section-introduction	
+proper base change	changement de base propre	SGA 4, XII, 5.1	51	changement de base propre 50, changement de base pour un morphisme propre 1	095T	etale-cohomology-theorem-proper-base-change	
+trace formula	formule des traces	SGA 4½, [Rapport]	32	formule des traces 32	03SJ	trace-section-trace-formula	
+w-contractible	w-contractile	our own	24	w-contractile 24	0981	proetale-definition-w-contractible	
+Weil cohomology theory	théorie cohomologique de Weil	usual word, no place looked up	64	théorie cohomologique de Weil 64	0FI2	weil-definition-weil-cohomology-theory	
+adic	adique	EGA I, 10.12.1	250	adique 249	0GBR	formal-spaces-definition-adic-homomorphism	
+algebraic space	espace algébrique	[BrP] ; Hodge III	5828	espace algébrique 5803	025Y	spaces-definition-algebraic-space	
+algebraic stack	champ algébrique	[BrP]	1435	champ algébrique 1414	072R	stacks-introduction-definition-algebraic-stack	
+algebraization	algébrisation	SGA 4½, [Arcata]	100	algébris 93	0EI6	algebraization-section-introduction	
+categorical moduli space	espace de modules catégorique	our own	30	espace de modules catégorique 30	0DUG	stacks-more-morphisms-definition-categorical-quotient	
+coarse quotient	quotient grossier	our own	4	quotient grossier 4	04A2	groupoids-quotients-definition-coarse	
+decent	décent	our own	411	décent 408	03I8	decent-spaces-definition-very-reasonable	
+deformation	déformation	SGA 7, XV, 1.1.3	476	déformation 471	08KX	defos-section-introduction	
+Deligne-Mumford stack	champ de Deligne-Mumford	[BrP]	65	champ de Deligne-Mumford 56	03YO	algebraic-definition-deligne-mumford	
+diagonal	diagonal	EGA I, 5.3.1	507	diagonal 504	01KK	schemes-definition-separated	
+formal algebraic space	espace algébrique formel	our own	472	espace algébrique formel 471	0AIM	formal-spaces-definition-formal-algebraic-space	
+formal modification	modification formelle	our own	30	modification formelle 30	0GDK	restricted-definition-formal-modification	
+formal scheme	schéma formel	EGA I, 10.10.1	52	schéma formel 51	0AHY	formal-spaces-section-formal-schemes-EGA	
+Hilbert functor	foncteur de Hilbert	SGA 6, VIII ; SGA 2, VIII	7	foncteur de Hilbert 5	0CZY	quot-situation-hilb	
+ideal of definition	idéal de définition	EGA 0_I, 7.1.2	225	idéal de définition 224	07E8	more-algebra-definition-topological-ring	
+inertia	inertie	SGA 1, V (groupe d'inertie)	74	inertie 74	04Z2	categories-section-inertia	
+limit preserving	qui commute aux limites ; compatible aux limites	SGA 4, VI, 1.24 : « commute aux limites inductives filtrantes »	176	commute aux limites 127, compatible aux limites 32, préserve les limites 11	07XL	artin-definition-limit-preserving	
+moduli stack	champ de modules	[Be]	39	champ de modules 26, champ des 13	0E77	moduli-curves-definition-deligne-mumford	
+obstruction	obstruction	SGA 1, III	110	obstruction 108	07YG	artin-definition-obstruction-theory	
+openness of versality	ouverture de la versalité	our own	52	ouverture de la versalité 49	07XQ	artin-definition-openness-versality	
+open subspace	sous-espace ouvert	SGA 7, IX, 13.1	409	sous-espace ouvert 402	02YU	spaces-definition-immersion	
+Picard functor	foncteur de Picard	SGA 6, XII ; [BrP]	15	foncteur de Picard 15	0B9L	pic-definition-picard-functor	
+presentation	présentation	[BrP]	3261	présentation 3248	04TI	algebraic-definition-presentation	
+prorepresentable	pro-représentable	SGA 4, I, 8.10	70	pro-représentable 69	06GX	formal-defos-definition-prorepresentable	
+Quot functor	foncteur de Quot	usual word, no place looked up	14	foncteur Quot 4, foncteur de Quot 7	09TR	quot-situation-quot	
+quotient stack	champ quotient	[BR]	113	champ quotient 110	044Q	spaces-groupoids-definition-quotient-stack	
+representable by algebraic spaces	représentable par des espaces algébriques	[BrP]	496	représentable par des espaces algébriques 489	02ZW	algebraic-definition-representable-by-algebraic-spaces	
+residual gerbe	gerbe résiduelle	[TVa]	51	gerbe résiduelle 50	06MU	stacks-properties-definition-residual-gerbe	
+rig-étale	rig-étale	our own	91	rig-étale 91	0AQM	restricted-definition-rig-etale	
+stabilizer	stabilisateur	SGA 1, V ; [Br]	64	stabilisateur 64	0236	groupoids-definition-stabilizer-groupoid	
+stable curve	courbe stable	SGA 7, I, 5.1	23	stable 23	0E75	moduli-curves-definition-stable	
+tangent space	espace tangent	EGA IV, 16.5.13	112	espace tangent 112	06IG	formal-defos-definition-tangent-space	
+topologically nilpotent	topologiquement nilpotent	EGA 0_I, 7.1.1	41	topologiquement nilpotent 39	0AMV	formal-spaces-definition-weakly-admissible	
+versal	versel	SGA 7, XV, 1.1.3	185	versel 185	0CXJ	artin-definition-versal-formal-object	

@@ -1,54 +1,53 @@
 {
-  "schema": "faithful_french_release_preparation_v1",
-  "status": "PUBLIC_VERIFIED",
-  "zenodo_record_doi": "10.5281/zenodo.23069850",
-  "github_release_url": "https://github.com/KokunoYumeto/stacks-fr/releases/tag/fr-2026.09.30-faithful116-r1",
-  "publication_receipt": "receipts/2026-09-30-faithful116/FRENCH_PUBLICATION_RECEIPT.json",
-  "publication_receipt_sha256": "9DC8A8A9F03E7F5734EE0C942DBFB77A848A48AC6147946AA2BD5A2DF9116B26",
-  "repository": "KokunoYumeto/stacks-fr",
-  "tag": "fr-2026.09.30-faithful116-r1",
-  "authority_commit": "a04446e57ec1fbc252a871afcec7752fb2807b14",
-  "zenodo_concept_doi": "10.5281/zenodo.22134072",
-  "previous_zenodo_record": 22883714,
-  "coverage_units": 116,
-  "pages": 8372,
-  "source_sha256": "88F60FCE6CAA11ECFE12054AED74F332F8CD4C51ABF7F7387C7547B9B31D162E",
-  "prior_public_access_preserved": true,
-  "files": [
-    {
-      "name": "01_stacks_project_french_complete_116.pdf",
-      "bytes": 62350057,
-      "sha256": "410B99CE96C1020F3DC8982A46853F0BD71878AE6B368FA07728F16E2A3520E9"
-    },
-    {
-      "name": "02_stacks_project_french_complete_116.tex",
-      "bytes": 32029589,
-      "sha256": "88F60FCE6CAA11ECFE12054AED74F332F8CD4C51ABF7F7387C7547B9B31D162E"
-    },
-    {
-      "name": "03_stacks_project_french_complete_source.zip",
-      "bytes": 13737857,
-      "sha256": "9A6CA6C8AA048AACDA009541257C28B6DADC5060D92D28C9ECA2F3F08B309867"
-    },
-    {
-      "name": "04_stacks_project_french_restoration_evidence.zip",
-      "bytes": 3830363,
-      "sha256": "88BBC5B7B18D79D7BAB2E0DF095E2C3672A8721FFC62D8677AFC7D277EA0FFFE"
-    },
-    {
-      "name": "06_LISEZ_MOI_PUBLICATION.md",
-      "bytes": 5160,
-      "sha256": "5F1051292D7968D604B5E3D449EA5ABA14A588CF0BAE84BF7294C4BCCA0BE661"
-    },
-    {
-      "name": "07_EMPREINTES_SHA256.txt",
-      "bytes": 542,
-      "sha256": "CC2CC9F50D51A9D5327E39BBCED9F2168B519820DD65E30C7A2634476BBF2597"
-    }
-  ],
-  "ai_disclosure": {
-    "initial_translation": "GPT-5.6 Sol, Ultra",
-    "restoration_and_release": "GPT-6.1 Sol, Ultra"
+ "schema": "stacks_translation_release_v2",
+ "repository": "KokunoYumeto/stacks-fr",
+ "tag": "fr-2026.12.23-c304430-r1",
+ "release_url": "https://github.com/KokunoYumeto/stacks-fr/releases/tag/fr-2026.12.23-c304430-r1",
+ "date": "2026-12-23",
+ "upstream": "https://github.com/stacks/stacks-project",
+ "authority_commit": "c304430680067bbf297f5de395d173e0d2e42e3a",
+ "coverage_units": 116,
+ "pages": 8424,
+ "edition_folder": "editions/2026-12-23-c304430",
+ "files": [
+  {
+   "name": "01_stacks_project_francais_116.pdf",
+   "bytes": 63030054,
+   "sha256": "3EF3A9D90FC1B8D7EF6276D4DBA6430979B387DFA338D6E4B8AB93090E65F9A4"
   },
-  "visual_scope": "12 selected pages, not a new full-corpus visual or language audit"
+  {
+   "name": "02_stacks_project_francais_116.tex",
+   "bytes": 32362546,
+   "sha256": "67A74CA2FE51E59B7A721067D7193D88BCFDD713964A11D6F2DDBB849CAEB18F"
+  },
+  {
+   "name": "03_stacks_project_francais_sources.zip",
+   "bytes": 7077934,
+   "sha256": "4A2A71A2F163270E350BE15DA3ADA70E3B30CA12C98EB949881909F372FC2ACF"
+  },
+  {
+   "name": "04_changements_2026-12.tsv",
+   "bytes": 828308,
+   "sha256": "BCC2B8CCAA2E33BB5E65CBC8347C6BCE6B6B0D36C517312C9E684D78373AED10"
+  },
+  {
+   "name": "06_LISEZ_MOI.md",
+   "bytes": 3437,
+   "sha256": "616D93B99C9CF69CB480732A618AB35A90552702B629FA5352C66BFD32DBB0B5"
+  },
+  {
+   "name": "07_EMPREINTES_SHA256.txt",
+   "bytes": 482,
+   "sha256": "886C45C60AD99A0DFB0FC7883F1888048DEB845476ABEEA69661BB681B9FE16A"
+  }
+ ],
+ "ai_disclosure": {
+  "initial_translation": "OpenAI Codex, GPT-5.6 Sol, reasoning effort ultra (September 2026)",
+  "restoration": "OpenAI Codex, GPT-6.1 Sol, reasoning effort ultra (30 September 2026)",
+  "this_edition": "Claude Opus 5.6 (Anthropic): changed passages, corrections and second reading at effort high; method, assembly and checks at effort max"
+ },
+ "previous_releases": [
+  "fr-2026.09.30-faithful116-r1",
+  "fr-2026.09.21-complete116-r1"
+ ]
 }

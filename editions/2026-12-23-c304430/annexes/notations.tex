@@ -1,0 +1,86 @@
+% Annexe de l'édition française : notations et conventions. A placer après le glossaire, avant la bibliographie. Demande \usepackage{longtable}.
+\chapter*{Annexe de l'édition française : notations et conventions}
+\phantomsection
+\label{annexe-notations}
+
+\noindent
+Cette annexe n'appartient pas au texte du Stacks Project. Elle réunit ce que le livre suppose partout, ce que la traduction a fixé, et les
+points où un lecteur venu d'EGA et de SGA trouvera autre chose.
+
+\bigskip\noindent
+\textbf{Ce qui vient du Stacks Project.}
+
+\smallskip\noindent
+Le chapitre \hyperref[conventions-section-phantom]{Conventions} fixe le cadre. On travaille dans la théorie des ensembles de
+Zermelo--Fraenkel avec l'axiome du choix, sans univers (section \ref{conventions-section-sets}). Une catégorie a un ensemble d'objets ; les
+\og grandes\fg{} catégories admises sont énumérées dans Catégories, remarque \ref{categories-remark-big-categories}. Un anneau est commutatif
+et a une unité, un module est unitaire (section \ref{conventions-section-algebra}). Les ensembles de nombres sont en caractères gras, et
+$\mathbf{N} = \{1, 2, 3, \ldots\}$ ne contient pas $0$ (section \ref{conventions-section-notation}).
+
+\smallskip\noindent
+Un schéma n'est pas supposé séparé (Schémas, définition \ref{schemes-definition-scheme}). Une variété est un schéma intègre, séparé et de type
+fini sur un corps, qui n'est pas supposé algébriquement clos (Variétés, définition \ref{varieties-definition-variety}). Les espaces algébriques et les
+champs algébriques sont définis au moyen de la topologie fppf et sans condition de séparation (Espaces algébriques, définition
+\ref{spaces-definition-algebraic-space} ; Champs algébriques, définition \ref{algebraic-definition-algebraic-stack}).
+
+\bigskip\noindent
+\textbf{Ce que la traduction a fixé.}
+
+\begin{itemize}
+\item \emph{Formules.} Les formules sont celles de l'original ; seuls les mots qu'elles contiennent sont traduits : \og et\fg, \og si\fg,
+\og pour tout\fg, \og tel que\fg, \og avec\fg.
+\item \emph{Opérateurs.} $\Hom$, $\Ext$, $\text{Tor}$, $\Spec$, $\text{Proj}$, $\Ker$, $\Coker$, $\lim$, $\colim$, $\text{Supp}$, $\text{Ass}$,
+$\text{Ann}$ et leurs semblables restent tels quels. Sont traduits : $\text{longueur}$ (\emph{length}), $\text{prof}$ (\emph{depth}, la profondeur),
+$\text{hauteur}$ (\emph{height}), $\text{rang}$ (\emph{rank}), $\text{taille}$ (\emph{size}), $\text{Norme}$ (\emph{Norm}), $\text{Flèches}$
+(\emph{Arrows}), $\text{Égalisateur}$ (\emph{Equalizer}), $\text{car}$ (\emph{char}, la caractéristique), $\text{ppcm}$ (\emph{lcm}). Le degré de
+transcendance est noté $\text{trdeg}$.
+\item \emph{Catégories.} Les noms formés d'un mot entier sont traduits : $\textit{Ensembles}$ (\emph{Sets}),
+$\textit{Espaces}$ (\emph{Spaces}), $\textit{Groupoïdes}$ (\emph{Groupoids}). Les abréviations restent : $\Sch$, $\textit{Mod}$, $\textit{Ab}$,
+$\QCoh$, $\textit{Coh}$, $\Sh$, $\textit{PSh}$.
+\item \emph{Limites.} $\lim$ est la limite (projective), $\colim$ la colimite, que le texte appelle aussi limite inductive. \og Limite\fg{} sans
+adjectif veut dire limite projective.
+\item \emph{Images.} $f^{-1}\mathcal{F}$ et $f^*\mathcal{F}$ sont appelés tantôt image inverse, tantôt image réciproque ; c'est la même chose.
+Pour un objet au-dessus d'une base, \emph{pullback} est rendu par changement de base.
+\item \emph{Fini localement libre} se dit d'un morphisme, \emph{localement libre de type fini} ou \emph{de rang fini} d'un module : c'est l'anglais
+\emph{finite locally free} dans les deux cas.
+\item \emph{Entier et intègre.} L'anglais \emph{integral} a deux sens. Un morphisme (ou un élément) est \emph{entier}, un schéma est \emph{intègre}.
+\item \emph{Renvois et numéros.} Les chapitres, les sections et les énoncés ont la même place que dans le livre anglais. Un renvoi à un autre
+chapitre donne d'abord le titre du chapitre : \og Algèbre, lemme \ldots\fg. Les étiquettes (\emph{tags}) du site
+\url{https://stacks.math.columbia.edu} ne sont pas imprimées dans le livre ; le \hyperref[annexe-glossaire]{glossaire} donne celles des définitions
+principales.
+\item \emph{Démonstrations omises.} \og Omis\fg{} ou \og Démonstration omise\fg{} traduit \emph{Omitted} : c'est l'original qui omet la démonstration.
+\item \emph{Noms propres.} Ils gardent la forme de l'original, sauf un usage français établi. Les adjectifs tirés d'un nom suivent l'usage
+français : noethérien, artinien, hensélien, japonais.
+\end{itemize}
+
+\bigskip\noindent
+\textbf{Ce qui s'écrit autrement dans EGA et SGA.}
+
+{\small
+\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt plus 1fill}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{0.35\textwidth}p{0.33\textwidth}p{0.26\textwidth}@{}}
+\textbf{Ici} & \textbf{EGA, SGA} & \textbf{Lieu}\\[2pt]\hline\endhead
+\raggedright schéma ; schéma séparé & \raggedright préschéma ; schéma & \raggedright EGA I, 2.1.2 et 5.4.1\tabularnewline
+\raggedright $\mathcal{O}_X$-module, idéal, algèbre & \raggedright $\mathcal{O}_X$-Module, Idéal, Algèbre, avec une majuscule pour les faisceaux & \raggedright EGA $0_{\mathrm{I}}$, 4 et 5\tabularnewline
+\raggedright $\lim$, limite & \raggedright $\varprojlim$, limite projective & \raggedright EGA $0_{\mathrm{I}}$, 3.1.2\tabularnewline
+\raggedright $\colim$, colimite & \raggedright $\varinjlim$, limite inductive & \raggedright SGA 4, I, 2\tabularnewline
+\raggedright image inverse d'un faisceau & \raggedright image réciproque & \raggedright EGA $0_{\mathrm{I}}$, 3.5.3\tabularnewline
+\raggedright $\text{longueur}(M)$, $\text{hauteur}(\mathfrak p)$ & \raggedright $\mathrm{long}(M)$, $\mathrm{ht}(\mathfrak p)$ & \raggedright EGA $0_{\mathrm{IV}}$, 16.1.3 et 16.2.1\tabularnewline
+\raggedright $\text{trdeg}_k(K)$ & \raggedright $\mathrm{deg.tr}_k K$ & \raggedright EGA IV, 3.4.9\tabularnewline
+\raggedright $\kappa(x)$, corps résiduel & \raggedright $\boldsymbol{k}(x)$ & \raggedright EGA $0_{\mathrm{I}}$, 5.5.1\tabularnewline
+\raggedright nulle part dense & \raggedright rare & \raggedright EGA $0_{\mathrm{I}}$, 2.1.1\tabularnewline
+\raggedright anneau de Nagata & \raggedright anneau universellement japonais & \raggedright EGA IV, 7.7.2\tabularnewline
+\raggedright diviseur de Cartier effectif (un sous-schéma fermé) & \raggedright diviseur positif & \raggedright EGA IV, 21.1.6\tabularnewline
+\raggedright image schématique & \raggedright image fermée d'un préschéma & \raggedright EGA I, 9.5.3\tabularnewline
+\raggedright lisse & \raggedright simple, dans FGA & \raggedright FGA, exp. 182 ; EGA IV, 17.3.1 dit \og lisse\fg\tabularnewline
+\raggedright non ramifié & \raggedright non ramifié, ou net & \raggedright EGA IV, 17.3.1\tabularnewline
+\raggedright complexe double & \raggedright bicomplexe & \raggedright EGA $0_{\mathrm{III}}$, 11.2.1\tabularnewline
+\raggedright équivalence d'homotopie & \raggedright homotopisme & \raggedright Verdier, 2.5.11\tabularnewline
+\raggedright sous-catégorie de Serre & \raggedright sous-catégorie épaisse & \raggedright SGA 4$\frac12$, [C.D.]\tabularnewline
+\raggedright dimension de Tor finie & \raggedright tor-dimension finie & \raggedright SGA 6, III, 3\tabularnewline
+\raggedright site : une catégorie et un ensemble de recouvrements & \raggedright site : une catégorie munie d'une topologie, donnée par des cribles & \raggedright SGA 4, II, 1.1.5 ; ici Sites et faisceaux, définition \ref{sites-definition-site}\tabularnewline
+\raggedright transformée stricte & \raggedright transformé pur & \raggedright SGA 7, X, 2.6\tabularnewline
+\end{longtable}}
+
+\noindent
+{\small Rédaction et vérification : Claude Opus 5.6 (Anthropic), effort high, 23 décembre 2026.\par}
